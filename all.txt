@@ -28,8 +28,6 @@ http://tr.nyacat.pw:80/announce
 
 http://tracker.23794.top:6969/announce
 
-http://tracker.bittor.pw:1337/announce
-
 http://tracker.dhitechnical.com:6969/announce
 
 http://tracker.dler.com:6969/announce
@@ -66,6 +64,8 @@ https://1.tracker.eu.org:443/announce
 
 https://1337.abcvg.info:443/announce
 
+https://edgev.duckdns.org:443/announce
+
 https://ht.therarbg.to:443/announce
 
 https://open.ftorrent.com:443/announce
@@ -75,8 +75,6 @@ https://t.213891.xyz:443/announce
 https://t1.hloli.org:443/announce
 
 https://tr.abiir.top:443/announce
-
-https://tr.burnabyhighstar.com:443/announce
 
 https://tr.nyacat.pw:443/announce
 
@@ -95,8 +93,6 @@ https://tracker.gcrenwp.top:443/announce
 https://tracker.jdx3.org:443/announce
 
 https://tracker.kuroy.me:443/announce
-
-https://tracker.linvk.com:443/announce
 
 https://tracker.nekomi.cn:443/announce
 
@@ -123,8 +119,6 @@ udp://[2a03:7220:8083:cd00::1]:451/announce
 udp://[2a04:ac00:1:3dd8::1:2710]:2710/announce
 
 udp://admin.52ywp.com:6969/announce
-
-udp://anime-tracker.aruku.kro.kr:8081/announce
 
 udp://announce.augrains.com:6969/announce
 
@@ -200,6 +194,8 @@ udp://tracker-udp.gbitt.info:80/announce
 
 udp://tracker.004430.xyz:1337/announce
 
+udp://tracker.23794.top:6969/announce
+
 udp://tracker.bittor.pw:1337/announce
 
 udp://tracker.bunk.im:6969/announce
@@ -224,6 +220,8 @@ udp://tracker.fastpeer.top:6969/announce
 
 udp://tracker.filemail.com:6969/announce
 
+udp://tracker.flatuslifir.is:6969/announce
+
 udp://tracker.fnix.net:6969/announce
 
 udp://tracker.gmi.gd:6969/announce
@@ -231,8 +229,6 @@ udp://tracker.gmi.gd:6969/announce
 udp://tracker.ilibr.org:6969/announce
 
 udp://tracker.ixuexi.click:6969/announce
-
-udp://tracker.linvk.com:6969/announce
 
 udp://tracker.nyaa.net:6969/announce
 
@@ -249,8 +245,6 @@ udp://tracker.opentrackr.org:1337/announce
 udp://tracker.peerfect.org:6969/announce
 
 udp://tracker.playground.ru:6969/announce
-
-udp://tracker.plx.im:6969/announce
 
 udp://tracker.qu.ax:6969/announce
 
@@ -285,8 +279,6 @@ udp://tracker2.itzmx.com:6961/announce
 udp://tracker3.itzmx.com:6961/announce
 
 udp://tracker4.itzmx.com:2710/announce
-
-udp://udp.tracker.linvk.com:6969/announce
 
 udp://v2.iperson.xyz:6969/announce
 
